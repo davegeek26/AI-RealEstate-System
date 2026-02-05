@@ -1,0 +1,8 @@
+python-dotenv>=1.0.1  # For reading environment variables stored in .env file
+langchain>=0.2.10     # Latest LangChain, includes DirectoryLoader etc.
+langchain-community>=0.2.6  # Community integrations like CSV/Excel loaders
+langchain-openai>=0.1.10     # For embeddings
+unstructured>=0.14.8  # Document loading
+chromadb>=0.5.2        # Vector storage
+openai>=1.31.1         # For embeddings
+tiktoken>=0.7.2        # For embeddings
