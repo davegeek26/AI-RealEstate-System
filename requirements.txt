@@ -6,3 +6,7 @@ unstructured>=0.14.8  # Document loading
 chromadb>=0.5.2        # Vector storage
 openai>=1.31.1         # For embeddings
 tiktoken>=0.7.2        # For embeddings
+fastapi>=0.115.0       # Web framework
+uvicorn>=0.32.0        # ASGI server
+langchain-mcp-adapters>=0.2.0  # MCP client for LangChain
+fastmcp>=2.0.0         # MCP server framework
